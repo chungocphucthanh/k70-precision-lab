@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0.0",
+  "discovered_at": "2026-11-27T14:17:26Z",
+  "device_serial": "192.168.100.6:5555",
+  "device_model": "23117RK66C",
+  "soc": "SM8650",
+  "kernel_release": "6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+  "android_sdk": 36,
+  "cpu_policies": {
+    "policy0": {
+      "policy_id": 0,
+      "affected_cpus": [
+        0,
+        1
+      ],
+      "scaling_available_frequencies": [
+        364800,
+        460800,
+        556800,
+        672000,
+        787200,
+        902400,
+        1017600,
+        1132800,
+        1248000,
+        1344000,
+        1459200,
+        1574400,
+        1689600,
+        1804800,
+        1920000,
+        2035200,
+        2150400,
+        2265600
+      ],
+      "scaling_min_freq_path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq",
+      "scaling_max_freq_path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq",
+      "scaling_cur_freq_path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_cur_freq",
+      "walt_paths": {
+        "up_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy0/walt/up_rate_limit_us",
+        "down_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy0/walt/down_rate_limit_us",
+        "hispeed_load": "/sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_load"
+      }
+    },
+    "policy2": {
+      "policy_id": 2,
+      "affected_cpus": [
+        2,
+        3,
+        4
+      ],
+      "scaling_available_frequencies": [
+        499200,
+        614400,
+        729600,
+        844800,
+        960000,
+        1075200,
+        1190400,
+        1286400,
+        1401600,
+        1497600,
+        1612800,
+        1708800,
+        1824000,
+        1920000,
+        2035200,
+        2131200,
+        2188800,
+        2246400,
+        2323200,
+        2380800,
+        2438400,
+        2515200,
+        2572800,
+        2630400,
+        2707200,
+        2764800,
+        2841600,
+        2899200,
+        2956800,
+        3014400,
+        3072000,
+        3148800
+      ],
+      "scaling_min_freq_path": "/sys/devices/system/cpu/cpufreq/policy2/scaling_min_freq",
+      "scaling_max_freq_path": "/sys/devices/system/cpu/cpufreq/policy2/scaling_max_freq",
+      "scaling_cur_freq_path": "/sys/devices/system/cpu/cpufreq/policy2/scaling_cur_freq",
+      "walt_paths": {
+        "up_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy2/walt/up_rate_limit_us",
+        "down_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy2/walt/down_rate_limit_us",
+        "hispeed_load": "/sys/devices/system/cpu/cpufreq/policy2/walt/hispeed_load"
+      }
+    },
+    "policy5": {
+      "policy_id": 5,
+      "affected_cpus": [
+        5,
+        6
+      ],
+      "scaling_available_frequencies": [
+        499200,
+        614400,
+        729600,
+        844800,
+        960000,
+        1075200,
+        1190400,
+        1286400,
+        1401600,
+        1497600,
+        1612800,
+        1708800,
+        1824000,
+        1920000,
+        2035200,
+        2131200,
+        2188800,
+        2246400,
+        2323200,
+        2380800,
+        2438400,
+        2515200,
+        2572800,
+        2630400,
+        2707200,
+        2764800,
+        2841600,
+        2899200,
+        2956800
+      ],
+      "scaling_min_freq_path": "/sys/devices/system/cpu/cpufreq/policy5/scaling_min_freq",
+      "scaling_max_freq_path": "/sys/devices/system/cpu/cpufreq/policy5/scaling_max_freq",
+      "scaling_cur_freq_path": "/sys/devices/system/cpu/cpufreq/policy5/scaling_cur_freq",
+      "walt_paths": {
+        "up_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy5/walt/up_rate_limit_us",
+        "down_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy5/walt/down_rate_limit_us",
+        "hispeed_load": "/sys/devices/system/cpu/cpufreq/policy5/walt/hispeed_load"
+      }
+    },
+    "policy7": {
+      "policy_id": 7,
+      "affected_cpus": [
+        7
+      ],
+      "scaling_available_frequencies": [
+        480000,
+        576000,
+        672000,
+        787200,
+        902400,
+        1017600,
+        1132800,
+        1248000,
+        1363200,
+        1478400,
+        1593600,
+        1708800,
+        1824000,
+        1939200,
+        2035200,
+        2112000,
+        2169600,
+        2246400,
+        2304000,
+        2380800,
+        2438400,
+        2496000,
+        2553600,
+        2630400,
+        2688000,
+        2745600,
+        2803200,
+        2880000,
+        2937600,
+        2995200,
+        3052800
+      ],
+      "scaling_min_freq_path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_min_freq",
+      "scaling_max_freq_path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_max_freq",
+      "scaling_cur_freq_path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_cur_freq",
+      "walt_paths": {
+        "up_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy7/walt/up_rate_limit_us",
+        "down_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy7/walt/down_rate_limit_us",
+        "hispeed_load": "/sys/devices/system/cpu/cpufreq/policy7/walt/hispeed_load"
+      }
+    }
+  },
+  "gpu": {
+    "kgsl_base_path": "/sys/class/kgsl/kgsl-3d0",
+    "pwrlevel_table": [
+      {
+        "pwrlevel": 0,
+        "freq_mhz": 903,
+        "freq_hz": 903000000
+      },
+      {
+        "pwrlevel": 1,
+        "freq_mhz": 834,
+        "freq_hz": 834000000
+      },
+      {
+        "pwrlevel": 2,
+        "freq_mhz": 770,
+        "freq_hz": 770000000
+      },
+      {
+        "pwrlevel": 3,
+        "freq_mhz": 720,
+        "freq_hz": 720000000
+      },
+      {
+        "pwrlevel": 4,
+        "freq_mhz": 680,
+        "freq_hz": 680000000
+      },
+      {
+        "pwrlevel": 5,
+        "freq_mhz": 629,
+        "freq_hz": 629000000
+      },
+      {
+        "pwrlevel": 6,
+        "freq_mhz": 578,
+        "freq_hz": 578000000
+      },
+      {
+        "pwrlevel": 7,
+        "freq_mhz": 500,
+        "freq_hz": 500000000
+      },
+      {
+        "pwrlevel": 8,
+        "freq_mhz": 422,
+        "freq_hz": 422000000
+      },
+      {
+        "pwrlevel": 9,
+        "freq_mhz": 366,
+        "freq_hz": 366000000
+      },
+      {
+        "pwrlevel": 10,
+        "freq_mhz": 310,
+        "freq_hz": 310000000
+      },
+      {
+        "pwrlevel": 11,
+        "freq_mhz": 272,
+        "freq_hz": 272000000
+      }
+    ],
+    "freq_direction": "descending_pwrlevel",
+    "min_pwrlevel_path": "/sys/class/kgsl/kgsl-3d0/min_pwrlevel",
+    "max_pwrlevel_path": "/sys/class/kgsl/kgsl-3d0/max_pwrlevel",
+    "thermal_pwrlevel_path": "/sys/class/kgsl/kgsl-3d0/thermal_pwrlevel",
+    "gpuclk_path": "/sys/class/kgsl/kgsl-3d0/gpuclk",
+    "bus_split_path": "/sys/class/kgsl/kgsl-3d0/bus_split",
+    "busy_path": "/sys/class/kgsl/kgsl-3d0/gpu_busy_percentage",
+    "bus_freq_path": null,
+    "devfreq": {
+      "min_freq_path": "/sys/class/kgsl/kgsl-3d0/devfreq/min_freq",
+      "max_freq_path": "/sys/class/kgsl/kgsl-3d0/devfreq/max_freq",
+      "cur_freq_path": "/sys/class/kgsl/kgsl-3d0/devfreq/cur_freq",
+      "available_frequencies_path": "/sys/class/kgsl/kgsl-3d0/devfreq/available_frequencies"
+    }
+  },
+  "thermal_zones": {
+    "battery": {
+      "zone_path": "/sys/class/thermal/thermal_zone74/temp",
+      "type": "battery",
+      "scale_to_c": 0.001
+    },
+    "skin": {
+      "zone_path": "/sys/class/thermal/thermal_zone55/temp",
+      "type": "xo-therm",
+      "scale_to_c": 0.001
+    },
+    "soc": {
+      "zone_path": "/sys/class/thermal/thermal_zone19/temp",
+      "type": "cpu-0-0-0",
+      "scale_to_c": 0.001
+    }
+  },
+  "power_calibration": {
+    "current_now_path": "/sys/class/power_supply/battery/current_now",
+    "voltage_now_path": "/sys/class/power_supply/battery/voltage_now",
+    "status_path": "/sys/class/power_supply/battery/status",
+    "capacity_path": "/sys/class/power_supply/battery/capacity",
+    "current_sign": 1,
+    "current_unit_scale": 0.001,
+    "voltage_unit_scale": 1e-06,
+    "verified_idle_power_w": 4.2155
+  },
+  "uclamp": {
+    "top_app_min_path": "/dev/cpuctl/top-app/cpu.uclamp.min",
+    "top_app_max_path": "/dev/cpuctl/top-app/cpu.uclamp.max",
+    "writable": true
+  },
+  "display": {
+    "dfps_enable_path": null
+  }
+}

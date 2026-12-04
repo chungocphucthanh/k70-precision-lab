@@ -1,0 +1,17 @@
+pydantic<3.0,>=2.6
+optuna<5.0,>=3.5
+typer<1.0,>=0.12
+rich<15.0,>=13.7
+numpy>=1.26
+
+[all]
+perfetto>=0.11
+plotly>=5.20
+pytest>=8.0
+
+[dev]
+pytest>=8.0
+
+[viz]
+perfetto>=0.11
+plotly>=5.20

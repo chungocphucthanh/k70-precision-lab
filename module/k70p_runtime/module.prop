@@ -1,0 +1,6 @@
+id=k70p_runtime
+name=K70P Precision Runtime
+version=v1.0.0
+versionCode=100
+author=k70p-precision-lab
+description=Lean thermal-aware runtime governor and WebUI controller for Redmi K70 Pro (SM8650).

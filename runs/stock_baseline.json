@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "captured_at": "2026-11-27T08:31:14Z",
+  "cpu_policies": {
+    "policy0": {
+      "scaling_min_freq": 672000,
+      "scaling_max_freq": 2265600
+    },
+    "policy2": {
+      "scaling_min_freq": 499200,
+      "scaling_max_freq": 3148800
+    },
+    "policy5": {
+      "scaling_min_freq": 499200,
+      "scaling_max_freq": 2956800
+    },
+    "policy7": {
+      "scaling_min_freq": 672000,
+      "scaling_max_freq": 3302400
+    }
+  },
+  "gpu": {
+    "min_pwrlevel": 5,
+    "max_pwrlevel": 0,
+    "bus_split": 1
+  },
+  "walt": {
+    "policy0": {
+      "up_rate_limit_us": 1000,
+      "down_rate_limit_us": 2000,
+      "hispeed_load": 90
+    },
+    "policy2": {
+      "up_rate_limit_us": 1000,
+      "down_rate_limit_us": 2000,
+      "hispeed_load": 90
+    },
+    "policy5": {
+      "up_rate_limit_us": 1000,
+      "down_rate_limit_us": 2000,
+      "hispeed_load": 90
+    },
+    "policy7": {
+      "up_rate_limit_us": 1000,
+      "down_rate_limit_us": 2000,
+      "hispeed_load": 90
+    }
+  },
+  "uclamp": {
+    "top_app_min": "0.00",
+    "top_app_max": "max"
+  },
+  "vm": {
+    "swappiness": 60,
+    "vfs_cache_pressure": 80,
+    "dirty_ratio": 20,
+    "dirty_background_ratio": 10
+  },
+  "dfps_enable": null,
+  "android_settings": {
+    "system": {
+      "screen_brightness": "40",
+      "screen_brightness_mode": "0"
+    },
+    "global": {
+      "stay_on_while_plugged_in": "0"
+    },
+    "secure": {}
+  },
+  "baseline_metrics": {
+    "perfetto": {
+      "frame_count": 0,
+      "avg_fps": 0.0,
+      "low_1pct_fps": 0.0,
+      "low_0_1pct_fps": 0.0,
+      "p99_frame_ms": 0.0,
+      "jank_ratio_pct": 0.0,
+      "frametime_cv": 0.0,
+      "cpu_freq_dist_mhz": {},
+      "gpu_freq_dist_mhz": {},
+      "throttle_onset_s": null,
+      "invalid_reason": "NO_FRAMES_CAPTURED"
+    },
+    "telemetry": {
+      "sample_count": 36,
+      "valid_power_samples": 36,
+      "na_count": 0,
+      "duration_s": 34.269,
+      "t_batt_start_c": 35.6,
+      "t_batt_peak_c": 35.7,
+      "t_skin_peak_c": 39.62,
+      "t_soc_peak_c": 57.1,
+      "dt_batt_dt_c_per_min": -0.2687502069900592,
+      "avg_power_w": 2.0917124999999994,
+      "daemon_override_pct": 0.0
+    }
+  }
+}

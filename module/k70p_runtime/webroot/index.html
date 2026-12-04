@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>K70P Precision Runtime</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <h1>K70P Precision Runtime</h1>
+        <span class="subtitle">SM8650 · HyperOS · <code>k70p_runtime</code></span>
+      </div>
+      <div class="status-pill" id="daemon-pill">
+        <span class="dot" id="daemon-dot"></span>
+        <span id="daemon-status-text">Connecting...</span>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div class="card-header">
+          <h2>Runtime Mode</h2>
+          <span class="badge" id="active-mode-badge">auto</span>
+        </div>
+        <div class="mode-grid" id="mode-selector">
+          <button type="button" class="mode-btn" data-mode="auto">
+            <span class="mode-title">Auto Dynamic</span>
+            <span class="mode-desc">4-stage hysteresis (Burst -> Safety)</span>
+          </button>
+          <button type="button" class="mode-btn" data-mode="tec_cooler">
+            <span class="mode-title">TEC Cooler 100%</span>
+            <span class="mode-desc">Unlocked + 46.5°C / 92°C guard</span>
+          </button>
+          <button type="button" class="mode-btn" data-mode="cool">
+            <span class="mode-title">Cool</span>
+            <span class="mode-desc">Target <= 41.5°C sustained</span>
+          </button>
+          <button type="button" class="mode-btn" data-mode="stock">
+            <span class="mode-title">Stock</span>
+            <span class="mode-desc">Restore baseline kernel caps</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>Live Telemetry</h2>
+          <span class="badge" id="context-badge">DAILY</span>
+        </div>
+        <div class="telemetry-grid">
+          <div class="metric">
+            <span class="metric-label">Foreground App</span>
+            <span class="metric-value mono" id="tel-fg-pkg">none</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Active Stage</span>
+            <span class="metric-value mono" id="tel-stage">--</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">T_batt</span>
+            <span class="metric-value num" id="tel-tbatt">-- °C</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">T_skin</span>
+            <span class="metric-value num" id="tel-tskin">-- °C</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">T_soc</span>
+            <span class="metric-value num" id="tel-tsoc">-- °C</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Daemon PID</span>
+            <span class="metric-value num" id="tel-pid">--</span>
+          </div>
+        </div>
+        <div class="error-banner hidden" id="tel-error"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>Game Package List</h2>
+          <span class="badge" id="game-count-badge">0</span>
+        </div>
+        <form class="add-game-row" id="add-game-form">
+          <input
+            type="text"
+            id="input-game-pkg"
+            placeholder="com.example.game"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+          >
+          <button type="submit" class="btn-primary" id="btn-add-game">Add</button>
+        </form>
+        <ul class="game-list" id="game-packages-list"></ul>
+      </section>
+
+      <section class="card danger-card">
+        <div class="card-header">
+          <h2>Safety Override</h2>
+        </div>
+        <p class="hint">Immediately restores captured stock sysfs frequencies, KGSL powerlevels, WALT, uclamp, and DFPS.</p>
+        <button type="button" class="btn-danger" id="btn-emergency-reset">
+          Emergency Stock Reset
+        </button>
+      </section>
+    </main>
+
+    <footer class="toast-bar" id="toast-bar">Ready</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

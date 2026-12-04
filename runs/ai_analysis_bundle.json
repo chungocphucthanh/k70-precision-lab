@@ -1,0 +1,663 @@
+{
+  "schema_version": "1.0.0",
+  "exported_at": "2026-11-27T14:28:27Z",
+  "capabilities": {
+    "schema_version": "1.0.0",
+    "discovered_at": "2026-11-27T14:17:26Z",
+    "device_serial": "192.168.100.6:5555",
+    "device_model": "23117RK66C",
+    "soc": "SM8650",
+    "kernel_release": "6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+    "android_sdk": 36,
+    "cpu_policies": {
+      "policy0": {
+        "policy_id": 0,
+        "affected_cpus": [
+          0,
+          1
+        ],
+        "scaling_available_frequencies": [
+          364800,
+          460800,
+          556800,
+          672000,
+          787200,
+          902400,
+          1017600,
+          1132800,
+          1248000,
+          1344000,
+          1459200,
+          1574400,
+          1689600,
+          1804800,
+          1920000,
+          2035200,
+          2150400,
+          2265600
+        ],
+        "scaling_min_freq_path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq",
+        "scaling_max_freq_path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq",
+        "scaling_cur_freq_path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_cur_freq",
+        "walt_paths": {
+          "up_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy0/walt/up_rate_limit_us",
+          "down_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy0/walt/down_rate_limit_us",
+          "hispeed_load": "/sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_load"
+        }
+      },
+      "policy2": {
+        "policy_id": 2,
+        "affected_cpus": [
+          2,
+          3,
+          4
+        ],
+        "scaling_available_frequencies": [
+          499200,
+          614400,
+          729600,
+          844800,
+          960000,
+          1075200,
+          1190400,
+          1286400,
+          1401600,
+          1497600,
+          1612800,
+          1708800,
+          1824000,
+          1920000,
+          2035200,
+          2131200,
+          2188800,
+          2246400,
+          2323200,
+          2380800,
+          2438400,
+          2515200,
+          2572800,
+          2630400,
+          2707200,
+          2764800,
+          2841600,
+          2899200,
+          2956800,
+          3014400,
+          3072000,
+          3148800
+        ],
+        "scaling_min_freq_path": "/sys/devices/system/cpu/cpufreq/policy2/scaling_min_freq",
+        "scaling_max_freq_path": "/sys/devices/system/cpu/cpufreq/policy2/scaling_max_freq",
+        "scaling_cur_freq_path": "/sys/devices/system/cpu/cpufreq/policy2/scaling_cur_freq",
+        "walt_paths": {
+          "up_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy2/walt/up_rate_limit_us",
+          "down_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy2/walt/down_rate_limit_us",
+          "hispeed_load": "/sys/devices/system/cpu/cpufreq/policy2/walt/hispeed_load"
+        }
+      },
+      "policy5": {
+        "policy_id": 5,
+        "affected_cpus": [
+          5,
+          6
+        ],
+        "scaling_available_frequencies": [
+          499200,
+          614400,
+          729600,
+          844800,
+          960000,
+          1075200,
+          1190400,
+          1286400,
+          1401600,
+          1497600,
+          1612800,
+          1708800,
+          1824000,
+          1920000,
+          2035200,
+          2131200,
+          2188800,
+          2246400,
+          2323200,
+          2380800,
+          2438400,
+          2515200,
+          2572800,
+          2630400,
+          2707200,
+          2764800,
+          2841600,
+          2899200,
+          2956800
+        ],
+        "scaling_min_freq_path": "/sys/devices/system/cpu/cpufreq/policy5/scaling_min_freq",
+        "scaling_max_freq_path": "/sys/devices/system/cpu/cpufreq/policy5/scaling_max_freq",
+        "scaling_cur_freq_path": "/sys/devices/system/cpu/cpufreq/policy5/scaling_cur_freq",
+        "walt_paths": {
+          "up_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy5/walt/up_rate_limit_us",
+          "down_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy5/walt/down_rate_limit_us",
+          "hispeed_load": "/sys/devices/system/cpu/cpufreq/policy5/walt/hispeed_load"
+        }
+      },
+      "policy7": {
+        "policy_id": 7,
+        "affected_cpus": [
+          7
+        ],
+        "scaling_available_frequencies": [
+          480000,
+          576000,
+          672000,
+          787200,
+          902400,
+          1017600,
+          1132800,
+          1248000,
+          1363200,
+          1478400,
+          1593600,
+          1708800,
+          1824000,
+          1939200,
+          2035200,
+          2112000,
+          2169600,
+          2246400,
+          2304000,
+          2380800,
+          2438400,
+          2496000,
+          2553600,
+          2630400,
+          2688000,
+          2745600,
+          2803200,
+          2880000,
+          2937600,
+          2995200,
+          3052800
+        ],
+        "scaling_min_freq_path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_min_freq",
+        "scaling_max_freq_path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_max_freq",
+        "scaling_cur_freq_path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_cur_freq",
+        "walt_paths": {
+          "up_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy7/walt/up_rate_limit_us",
+          "down_rate_limit_us": "/sys/devices/system/cpu/cpufreq/policy7/walt/down_rate_limit_us",
+          "hispeed_load": "/sys/devices/system/cpu/cpufreq/policy7/walt/hispeed_load"
+        }
+      }
+    },
+    "gpu": {
+      "kgsl_base_path": "/sys/class/kgsl/kgsl-3d0",
+      "pwrlevel_table": [
+        {
+          "pwrlevel": 0,
+          "freq_mhz": 903,
+          "freq_hz": 903000000
+        },
+        {
+          "pwrlevel": 1,
+          "freq_mhz": 834,
+          "freq_hz": 834000000
+        },
+        {
+          "pwrlevel": 2,
+          "freq_mhz": 770,
+          "freq_hz": 770000000
+        },
+        {
+          "pwrlevel": 3,
+          "freq_mhz": 720,
+          "freq_hz": 720000000
+        },
+        {
+          "pwrlevel": 4,
+          "freq_mhz": 680,
+          "freq_hz": 680000000
+        },
+        {
+          "pwrlevel": 5,
+          "freq_mhz": 629,
+          "freq_hz": 629000000
+        },
+        {
+          "pwrlevel": 6,
+          "freq_mhz": 578,
+          "freq_hz": 578000000
+        },
+        {
+          "pwrlevel": 7,
+          "freq_mhz": 500,
+          "freq_hz": 500000000
+        },
+        {
+          "pwrlevel": 8,
+          "freq_mhz": 422,
+          "freq_hz": 422000000
+        },
+        {
+          "pwrlevel": 9,
+          "freq_mhz": 366,
+          "freq_hz": 366000000
+        },
+        {
+          "pwrlevel": 10,
+          "freq_mhz": 310,
+          "freq_hz": 310000000
+        },
+        {
+          "pwrlevel": 11,
+          "freq_mhz": 272,
+          "freq_hz": 272000000
+        }
+      ],
+      "freq_direction": "descending_pwrlevel",
+      "min_pwrlevel_path": "/sys/class/kgsl/kgsl-3d0/min_pwrlevel",
+      "max_pwrlevel_path": "/sys/class/kgsl/kgsl-3d0/max_pwrlevel",
+      "thermal_pwrlevel_path": "/sys/class/kgsl/kgsl-3d0/thermal_pwrlevel",
+      "gpuclk_path": "/sys/class/kgsl/kgsl-3d0/gpuclk",
+      "bus_split_path": "/sys/class/kgsl/kgsl-3d0/bus_split",
+      "busy_path": "/sys/class/kgsl/kgsl-3d0/gpu_busy_percentage",
+      "bus_freq_path": null,
+      "devfreq": {
+        "min_freq_path": "/sys/class/kgsl/kgsl-3d0/devfreq/min_freq",
+        "max_freq_path": "/sys/class/kgsl/kgsl-3d0/devfreq/max_freq",
+        "cur_freq_path": "/sys/class/kgsl/kgsl-3d0/devfreq/cur_freq",
+        "available_frequencies_path": "/sys/class/kgsl/kgsl-3d0/devfreq/available_frequencies"
+      }
+    },
+    "thermal_zones": {
+      "battery": {
+        "zone_path": "/sys/class/thermal/thermal_zone74/temp",
+        "type": "battery",
+        "scale_to_c": 0.001
+      },
+      "skin": {
+        "zone_path": "/sys/class/thermal/thermal_zone55/temp",
+        "type": "xo-therm",
+        "scale_to_c": 0.001
+      },
+      "soc": {
+        "zone_path": "/sys/class/thermal/thermal_zone19/temp",
+        "type": "cpu-0-0-0",
+        "scale_to_c": 0.001
+      }
+    },
+    "power_calibration": {
+      "current_now_path": "/sys/class/power_supply/battery/current_now",
+      "voltage_now_path": "/sys/class/power_supply/battery/voltage_now",
+      "status_path": "/sys/class/power_supply/battery/status",
+      "capacity_path": "/sys/class/power_supply/battery/capacity",
+      "current_sign": 1,
+      "current_unit_scale": 0.001,
+      "voltage_unit_scale": 1e-06,
+      "verified_idle_power_w": 4.2155
+    },
+    "uclamp": {
+      "top_app_min_path": "/dev/cpuctl/top-app/cpu.uclamp.min",
+      "top_app_max_path": "/dev/cpuctl/top-app/cpu.uclamp.max",
+      "writable": true
+    },
+    "display": {
+      "dfps_enable_path": null
+    }
+  },
+  "stock_baseline": {
+    "schema_version": "1.0.0",
+    "captured_at": "2026-11-27T08:31:14Z",
+    "cpu_policies": {
+      "policy0": {
+        "scaling_min_freq": 672000,
+        "scaling_max_freq": 2265600
+      },
+      "policy2": {
+        "scaling_min_freq": 499200,
+        "scaling_max_freq": 3148800
+      },
+      "policy5": {
+        "scaling_min_freq": 499200,
+        "scaling_max_freq": 2956800
+      },
+      "policy7": {
+        "scaling_min_freq": 672000,
+        "scaling_max_freq": 3302400
+      }
+    },
+    "gpu": {
+      "min_pwrlevel": 5,
+      "max_pwrlevel": 0,
+      "bus_split": 1
+    },
+    "walt": {
+      "policy0": {
+        "up_rate_limit_us": 1000,
+        "down_rate_limit_us": 2000,
+        "hispeed_load": 90
+      },
+      "policy2": {
+        "up_rate_limit_us": 1000,
+        "down_rate_limit_us": 2000,
+        "hispeed_load": 90
+      },
+      "policy5": {
+        "up_rate_limit_us": 1000,
+        "down_rate_limit_us": 2000,
+        "hispeed_load": 90
+      },
+      "policy7": {
+        "up_rate_limit_us": 1000,
+        "down_rate_limit_us": 2000,
+        "hispeed_load": 90
+      }
+    },
+    "uclamp": {
+      "top_app_min": "0.00",
+      "top_app_max": "max"
+    },
+    "vm": {
+      "swappiness": 60,
+      "vfs_cache_pressure": 80,
+      "dirty_ratio": 20,
+      "dirty_background_ratio": 10
+    },
+    "dfps_enable": null,
+    "android_settings": {
+      "system": {
+        "screen_brightness": "40",
+        "screen_brightness_mode": "0"
+      },
+      "global": {
+        "stay_on_while_plugged_in": "0"
+      },
+      "secure": {}
+    },
+    "baseline_metrics": {
+      "perfetto": {
+        "frame_count": 0,
+        "avg_fps": 0.0,
+        "low_1pct_fps": 0.0,
+        "low_0_1pct_fps": 0.0,
+        "p99_frame_ms": 0.0,
+        "jank_ratio_pct": 0.0,
+        "frametime_cv": 0.0,
+        "cpu_freq_dist_mhz": {},
+        "gpu_freq_dist_mhz": {},
+        "actual_gpu_mean_mhz": null,
+        "actual_gpu_min_mhz": null,
+        "freq_adherence_pct": null,
+        "data_quality_flags": [],
+        "throttle_onset_s": null,
+        "invalid_reason": "NO_FRAMES_CAPTURED"
+      },
+      "telemetry": {
+        "sample_count": 36,
+        "valid_power_samples": 36,
+        "na_count": 0,
+        "duration_s": 34.269,
+        "t_batt_start_c": 35.6,
+        "t_batt_peak_c": 35.7,
+        "t_batt_end_c": 0.0,
+        "t_skin_peak_c": 39.62,
+        "t_soc_peak_c": 57.1,
+        "dt_batt_dt_c_per_min": -0.2687502069900592,
+        "avg_power_w": 2.0917124999999994,
+        "power_mean_w": 0.0,
+        "power_median_w": 0.0,
+        "power_std_w": 0.0,
+        "gpu_busy_mean_pct": null,
+        "gpu_bus_mean_mhz": null,
+        "batt_pct_end": null,
+        "batt_voltage_mean_mv": null,
+        "cpu_mean_mhz": {},
+        "actual_gpu_mean_mhz": null,
+        "actual_gpu_min_mhz": null,
+        "daemon_override_pct": 0.0
+      }
+    }
+  },
+  "konabess_audit": {
+    "schema_version": "1.0.0",
+    "audited_at": "2026-11-27T14:28:27Z",
+    "device_info": {
+      "model": "23117RK66C",
+      "soc": "SM8650",
+      "kernel_release": "6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+      "android_sdk": 36,
+      "device_serial": "192.168.100.6:5555"
+    },
+    "dmesg_start_marker": "K70P_AUDIT_START_1795789126",
+    "levels": [
+      {
+        "pwrlevel": 7,
+        "freq_mhz": 500,
+        "actual_gpu_mean_mhz": 500.0,
+        "actual_gpu_min_mhz": 500,
+        "freq_adherence_pct": 100.0,
+        "gpu_busy_mean_pct": 99.0,
+        "gpu_bus_mean_mhz": null,
+        "avg_fps": 0.0,
+        "low_1pct_fps": 0.0,
+        "low_0_1pct_fps": 0.0,
+        "p99_frame_ms": 0.0,
+        "frametime_cv": 0.0,
+        "jank_ratio_pct": 0.0,
+        "avg_power_w": 7.32323,
+        "power_median_w": 7.17398,
+        "power_std_w": 0.5684967757868112,
+        "fps_per_watt": 0.0,
+        "t_batt_start_c": 36.0,
+        "t_batt_peak_c": 36.1,
+        "t_batt_end_c": 36.1,
+        "t_skin_peak_c": 46.08,
+        "t_soc_peak_c": 83.7,
+        "dt_dt_c_per_min": 0.2399999266689526,
+        "batt_pct_end": 98,
+        "batt_voltage_mean_mv": 4103.6,
+        "cpu_mean_mhz": {
+          "policy0": 1959.68,
+          "policy2": 2933.76,
+          "policy5": 2629.76,
+          "policy7": 1123.84
+        },
+        "daemon_override_pct": 0.0,
+        "stability_status": "INVALID",
+        "dmesg_faults": [],
+        "data_quality_flags": [],
+        "bus_min_anomaly_warning": false,
+        "invalid_reason": "NO_FRAMES_CAPTURED"
+      },
+      {
+        "pwrlevel": 6,
+        "freq_mhz": 578,
+        "actual_gpu_mean_mhz": 578.0,
+        "actual_gpu_min_mhz": 578,
+        "freq_adherence_pct": 100.0,
+        "gpu_busy_mean_pct": 99.0,
+        "gpu_bus_mean_mhz": null,
+        "avg_fps": 0.0,
+        "low_1pct_fps": 0.0,
+        "low_0_1pct_fps": 0.0,
+        "p99_frame_ms": 0.0,
+        "frametime_cv": 0.0,
+        "jank_ratio_pct": 0.0,
+        "avg_power_w": 8.204795,
+        "power_median_w": 8.16079,
+        "power_std_w": 0.25811737881519853,
+        "fps_per_watt": 0.0,
+        "t_batt_start_c": 36.5,
+        "t_batt_peak_c": 37.5,
+        "t_batt_end_c": 37.5,
+        "t_skin_peak_c": 48.17,
+        "t_soc_peak_c": 86.8,
+        "dt_dt_c_per_min": 2.977325258813699,
+        "batt_pct_end": 97,
+        "batt_voltage_mean_mv": 4088.1,
+        "cpu_mean_mhz": {
+          "policy0": 2232.69,
+          "policy2": 3114.51,
+          "policy5": 2938.97,
+          "policy7": 2864.91
+        },
+        "daemon_override_pct": 0.0,
+        "stability_status": "INVALID",
+        "dmesg_faults": [],
+        "data_quality_flags": [],
+        "bus_min_anomaly_warning": false,
+        "invalid_reason": "NO_FRAMES_CAPTURED"
+      },
+      {
+        "pwrlevel": 4,
+        "freq_mhz": 680,
+        "actual_gpu_mean_mhz": 680.0,
+        "actual_gpu_min_mhz": 680,
+        "freq_adherence_pct": 100.0,
+        "gpu_busy_mean_pct": 99.0,
+        "gpu_bus_mean_mhz": null,
+        "avg_fps": 0.0,
+        "low_1pct_fps": 0.0,
+        "low_0_1pct_fps": 0.0,
+        "p99_frame_ms": 0.0,
+        "frametime_cv": 0.0,
+        "jank_ratio_pct": 0.0,
+        "avg_power_w": 9.321128709677419,
+        "power_median_w": 9.2183,
+        "power_std_w": 0.3976445922756613,
+        "fps_per_watt": 0.0,
+        "t_batt_start_c": 37.0,
+        "t_batt_peak_c": 37.2,
+        "t_batt_end_c": 37.2,
+        "t_skin_peak_c": 48.58,
+        "t_soc_peak_c": 89.2,
+        "dt_dt_c_per_min": 0.774279401823827,
+        "batt_pct_end": 94,
+        "batt_voltage_mean_mv": 4058.7,
+        "cpu_mean_mhz": {
+          "policy0": 1825.86,
+          "policy2": 2832.93,
+          "policy5": 2730.74,
+          "policy7": 1347.1
+        },
+        "daemon_override_pct": 0.0,
+        "stability_status": "INVALID",
+        "dmesg_faults": [],
+        "data_quality_flags": [],
+        "bus_min_anomaly_warning": false,
+        "invalid_reason": "NO_FRAMES_CAPTURED"
+      },
+      {
+        "pwrlevel": 2,
+        "freq_mhz": 770,
+        "actual_gpu_mean_mhz": null,
+        "actual_gpu_min_mhz": null,
+        "freq_adherence_pct": null,
+        "gpu_busy_mean_pct": null,
+        "gpu_bus_mean_mhz": null,
+        "avg_fps": 0.0,
+        "low_1pct_fps": 0.0,
+        "low_0_1pct_fps": 0.0,
+        "p99_frame_ms": 0.0,
+        "frametime_cv": 0.0,
+        "jank_ratio_pct": 0.0,
+        "avg_power_w": 0.0,
+        "power_median_w": 0.0,
+        "power_std_w": 0.0,
+        "fps_per_watt": 0.0,
+        "t_batt_start_c": 0.0,
+        "t_batt_peak_c": 0.0,
+        "t_batt_end_c": 0.0,
+        "t_skin_peak_c": 0.0,
+        "t_soc_peak_c": 0.0,
+        "dt_dt_c_per_min": 0.0,
+        "batt_pct_end": null,
+        "batt_voltage_mean_mv": null,
+        "cpu_mean_mhz": {},
+        "daemon_override_pct": 0.0,
+        "stability_status": "INVALID",
+        "dmesg_faults": [],
+        "data_quality_flags": [],
+        "bus_min_anomaly_warning": false,
+        "invalid_reason": "ADB command failed (shell su -c 'mkdir -p /data/misc/perfetto-traces && printf '\"'\"'%s'\"'\"' YnVmZmVyczogewogIHNpemVfa2I6IDY1NTM2CiAgZmlsbF9wb2xpY3k6IFJJTkdfQlVGRkVSCn0KZGF0YV9zb3VyY2VzOiB7CiAgY29uZmlnIHsKICAgIG5hbWU6ICJhbmRyb2lkLnN1cmZhY2VmbGluZ2VyLmZyYW1ldGltZWxpbmUiCiAgfQp9CmRhdGFfc291cmNlczogewogIGNvbmZpZyB7CiAgICBuYW1lOiAibGludXguZnRyYWNlIgogICAgZnRyYWNlX2NvbmZpZyB7CiAgICAgIGZ0cmFjZV9ldmVudHM6ICJwb3dlci9jcHVfZnJlcXVlbmN5IgogICAgICBmdHJhY2VfZXZlbnRzOiAicG93ZXIvZ3B1X2ZyZXF1ZW5jeSIKICAgICAgZnRyYWNlX2V2ZW50czogImtnc2wva2dzbF9wd3JsZXZlbCIKICAgICAgZnRyYWNlX2V2ZW50czogInRoZXJtYWwvdGhlcm1hbF90ZW1wZXJhdHVyZSIKICAgICAgYnVmZmVyX3NpemVfa2I6IDE2Mzg0CiAgICAgIGRyYWluX3BlcmlvZF9tczogMjUwCiAgICB9CiAgfQp9CmR1cmF0aW9uX21zOiAzNTAwMAp3cml0ZV9pbnRvX2ZpbGU6IHRydWUKZmlsZV93cml0ZV9wZXJpb2RfbXM6IDI1MDAK | base64 -d | /system/bin/perfetto --txt -c - -o /data/misc/perfetto-traces/k70p_trace_1795789420919_9908.pftrace && chmod 644 /data/misc/perfetto-traces/k70p_trace_1795789420919_9908.pftrace'): Warning: No PTY. CTRL+C won't gracefully stop the trace. If you are running perfetto via adb shell, use the -tt arg (adb shell -t perfetto ...) or consider using the helper script tools/record_android_trace from the Perfetto repository.\n\n[034.412]    perfetto_cmd.cc:1149 Connected to the Perfetto traced service, TTL: 35s"
+      },
+      {
+        "pwrlevel": 1,
+        "freq_mhz": 834,
+        "actual_gpu_mean_mhz": null,
+        "actual_gpu_min_mhz": null,
+        "freq_adherence_pct": null,
+        "gpu_busy_mean_pct": null,
+        "gpu_bus_mean_mhz": null,
+        "avg_fps": 0.0,
+        "low_1pct_fps": 0.0,
+        "low_0_1pct_fps": 0.0,
+        "p99_frame_ms": 0.0,
+        "frametime_cv": 0.0,
+        "jank_ratio_pct": 0.0,
+        "avg_power_w": 0.0,
+        "power_median_w": 0.0,
+        "power_std_w": 0.0,
+        "fps_per_watt": 0.0,
+        "t_batt_start_c": 0.0,
+        "t_batt_peak_c": 0.0,
+        "t_batt_end_c": 0.0,
+        "t_skin_peak_c": 0.0,
+        "t_soc_peak_c": 0.0,
+        "dt_dt_c_per_min": 0.0,
+        "batt_pct_end": null,
+        "batt_voltage_mean_mv": null,
+        "cpu_mean_mhz": {},
+        "daemon_override_pct": 0.0,
+        "stability_status": "INVALID",
+        "dmesg_faults": [],
+        "data_quality_flags": [],
+        "bus_min_anomaly_warning": false,
+        "invalid_reason": "ADB command failed (shell su -c 'mkdir -p /data/misc/perfetto-traces && printf '\"'\"'%s'\"'\"' YnVmZmVyczogewogIHNpemVfa2I6IDY1NTM2CiAgZmlsbF9wb2xpY3k6IFJJTkdfQlVGRkVSCn0KZGF0YV9zb3VyY2VzOiB7CiAgY29uZmlnIHsKICAgIG5hbWU6ICJhbmRyb2lkLnN1cmZhY2VmbGluZ2VyLmZyYW1ldGltZWxpbmUiCiAgfQp9CmRhdGFfc291cmNlczogewogIGNvbmZpZyB7CiAgICBuYW1lOiAibGludXguZnRyYWNlIgogICAgZnRyYWNlX2NvbmZpZyB7CiAgICAgIGZ0cmFjZV9ldmVudHM6ICJwb3dlci9jcHVfZnJlcXVlbmN5IgogICAgICBmdHJhY2VfZXZlbnRzOiAicG93ZXIvZ3B1X2ZyZXF1ZW5jeSIKICAgICAgZnRyYWNlX2V2ZW50czogImtnc2wva2dzbF9wd3JsZXZlbCIKICAgICAgZnRyYWNlX2V2ZW50czogInRoZXJtYWwvdGhlcm1hbF90ZW1wZXJhdHVyZSIKICAgICAgYnVmZmVyX3NpemVfa2I6IDE2Mzg0CiAgICAgIGRyYWluX3BlcmlvZF9tczogMjUwCiAgICB9CiAgfQp9CmR1cmF0aW9uX21zOiAzNTAwMAp3cml0ZV9pbnRvX2ZpbGU6IHRydWUKZmlsZV93cml0ZV9wZXJpb2RfbXM6IDI1MDAK | base64 -d | /system/bin/perfetto --txt -c - -o /data/misc/perfetto-traces/k70p_trace_1795789431484_9908.pftrace && chmod 644 /data/misc/perfetto-traces/k70p_trace_1795789431484_9908.pftrace'): Warning: No PTY. CTRL+C won't gracefully stop the trace. If you are running perfetto via adb shell, use the -tt arg (adb shell -t perfetto ...) or consider using the helper script tools/record_android_trace from the Perfetto repository.\n\n[045.029]    perfetto_cmd.cc:1149 Connected to the Perfetto traced service, TTL: 35s"
+      },
+      {
+        "pwrlevel": 0,
+        "freq_mhz": 903,
+        "actual_gpu_mean_mhz": null,
+        "actual_gpu_min_mhz": null,
+        "freq_adherence_pct": null,
+        "gpu_busy_mean_pct": null,
+        "gpu_bus_mean_mhz": null,
+        "avg_fps": 0.0,
+        "low_1pct_fps": 0.0,
+        "low_0_1pct_fps": 0.0,
+        "p99_frame_ms": 0.0,
+        "frametime_cv": 0.0,
+        "jank_ratio_pct": 0.0,
+        "avg_power_w": 0.0,
+        "power_median_w": 0.0,
+        "power_std_w": 0.0,
+        "fps_per_watt": 0.0,
+        "t_batt_start_c": 0.0,
+        "t_batt_peak_c": 0.0,
+        "t_batt_end_c": 0.0,
+        "t_skin_peak_c": 0.0,
+        "t_soc_peak_c": 0.0,
+        "dt_dt_c_per_min": 0.0,
+        "batt_pct_end": null,
+        "batt_voltage_mean_mv": null,
+        "cpu_mean_mhz": {},
+        "daemon_override_pct": 0.0,
+        "stability_status": "INVALID",
+        "dmesg_faults": [],
+        "data_quality_flags": [],
+        "bus_min_anomaly_warning": false,
+        "invalid_reason": "ADB command failed (shell su -c 'mkdir -p /data/misc/perfetto-traces && printf '\"'\"'%s'\"'\"' YnVmZmVyczogewogIHNpemVfa2I6IDY1NTM2CiAgZmlsbF9wb2xpY3k6IFJJTkdfQlVGRkVSCn0KZGF0YV9zb3VyY2VzOiB7CiAgY29uZmlnIHsKICAgIG5hbWU6ICJhbmRyb2lkLnN1cmZhY2VmbGluZ2VyLmZyYW1ldGltZWxpbmUiCiAgfQp9CmRhdGFfc291cmNlczogewogIGNvbmZpZyB7CiAgICBuYW1lOiAibGludXguZnRyYWNlIgogICAgZnRyYWNlX2NvbmZpZyB7CiAgICAgIGZ0cmFjZV9ldmVudHM6ICJwb3dlci9jcHVfZnJlcXVlbmN5IgogICAgICBmdHJhY2VfZXZlbnRzOiAicG93ZXIvZ3B1X2ZyZXF1ZW5jeSIKICAgICAgZnRyYWNlX2V2ZW50czogImtnc2wva2dzbF9wd3JsZXZlbCIKICAgICAgZnRyYWNlX2V2ZW50czogInRoZXJtYWwvdGhlcm1hbF90ZW1wZXJhdHVyZSIKICAgICAgYnVmZmVyX3NpemVfa2I6IDE2Mzg0CiAgICAgIGRyYWluX3BlcmlvZF9tczogMjUwCiAgICB9CiAgfQp9CmR1cmF0aW9uX21zOiAzNTAwMAp3cml0ZV9pbnRvX2ZpbGU6IHRydWUKZmlsZV93cml0ZV9wZXJpb2RfbXM6IDI1MDAK | base64 -d | /system/bin/perfetto --txt -c - -o /data/misc/perfetto-traces/k70p_trace_1795789691070_9908.pftrace && chmod 644 /data/misc/perfetto-traces/k70p_trace_1795789691070_9908.pftrace'): Warning: No PTY. CTRL+C won't gracefully stop the trace. If you are running perfetto via adb shell, use the -tt arg (adb shell -t perfetto ...) or consider using the helper script tools/record_android_trace from the Perfetto repository.\n\n[304.570]    perfetto_cmd.cc:1149 Connected to the Perfetto traced service, TTL: 35s"
+      }
+    ],
+    "vf_knee_levels": [],
+    "bus_min_anomalies": []
+  },
+  "express": {
+    "study_name": "k70p_express",
+    "total_trials": 0,
+    "valid_trials": 0,
+    "pareto_trial_ids": [],
+    "trials": []
+  },
+  "soak_results": []
+}
